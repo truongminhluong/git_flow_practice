@@ -1,6 +1,6 @@
 class ProductList {
   final List<Map<String, dynamic>> products = [
-    {'id': 1, 'name': 'Nike Air Force 1'},
+    {'id': 1, 'name': 'Nike Air Force 1 2026'},
     {'id': 2, 'name': 'Adidas Ultraboost'},
     {'id': 3, 'name': 'New Balance 530'},
   ];
