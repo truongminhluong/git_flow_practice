@@ -11,3 +11,6 @@
 
 ### Changed
 - Updated Nike product name to 2026.
+
+### Fixed
+- Corrected Adidas product name.
