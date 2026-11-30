@@ -14,3 +14,8 @@
 
 ### Fixed
 - Corrected Adidas product name.
+
+## [1.0.1] - 2026-11-30
+
+### Fixed
+- Corrected New Balance product name.
